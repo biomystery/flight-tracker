@@ -1,0 +1,72 @@
+{
+  "source": "trip_manual",
+  "captured_at": "2026-05-21T10:45:00-07:00",
+  "search_params": {
+    "origin": "LAX",
+    "destination": "NKG",
+    "departure_date": "2026-06-24",
+    "return_date": "2026-07-24"
+  },
+  "results": [
+    {
+      "price_total_usd": 879.00,
+      "currency_original": "USD",
+      "price_original": 879.00,
+      "airline_marketing": "Air China",
+      "airline_operating": "Air China",
+      "stops_outbound": 1,
+      "stops_inbound": 1,
+      "stop_airports_outbound": "PEK",
+      "stop_airports_inbound": "PEK",
+      "duration_outbound_minutes": 855,
+      "duration_inbound_minutes": 785,
+      "single_airline_flag": "yes",
+      "same_ticket_flag": "yes",
+      "cabin": "economy",
+      "baggage_info": "1 checked bag included",
+      "fare_class": "Y",
+      "booking_url_or_reference": "https://www.trip.com/flights/lax-to-nkg/example",
+      "notes": "example record from trip.com manual capture"
+    },
+    {
+      "price_total_usd": 852.00,
+      "currency_original": "USD",
+      "price_original": 852.00,
+      "airline_marketing": "China Eastern",
+      "airline_operating": "China Eastern",
+      "stops_outbound": 1,
+      "stops_inbound": 1,
+      "stop_airports_outbound": "PVG",
+      "stop_airports_inbound": "PVG",
+      "duration_outbound_minutes": 875,
+      "duration_inbound_minutes": 815,
+      "single_airline_flag": "yes",
+      "same_ticket_flag": "yes",
+      "cabin": "economy",
+      "baggage_info": "1 checked bag included",
+      "fare_class": "M",
+      "booking_url_or_reference": "https://www.trip.com/flights/lax-to-nkg/example2",
+      "notes": "example record from trip.com manual capture"
+    },
+    {
+      "price_total_usd": 1105.00,
+      "currency_original": "USD",
+      "price_original": 1105.00,
+      "airline_marketing": "United",
+      "airline_operating": "United",
+      "stops_outbound": 1,
+      "stops_inbound": 1,
+      "stop_airports_outbound": "NRT",
+      "stop_airports_inbound": "NRT",
+      "duration_outbound_minutes": 955,
+      "duration_inbound_minutes": 905,
+      "single_airline_flag": "yes",
+      "same_ticket_flag": "yes",
+      "cabin": "economy",
+      "baggage_info": "no free checked bag",
+      "fare_class": "N",
+      "booking_url_or_reference": "https://www.trip.com/flights/lax-to-nkg/example3",
+      "notes": "example record from trip.com manual capture"
+    }
+  ]
+}

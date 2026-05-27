@@ -1,0 +1,33 @@
+route:
+  origin: LAX
+  destination: NKG
+
+search:
+  departure_date_start: "2026-06-24"
+  departure_date_end: "2026-06-30"
+  stay_lengths: [28, 29, 30, 31, 32]
+  cabin: economy
+  passengers: 1
+
+filters:
+  stops_outbound: 1
+  stops_inbound: 1
+  stay_min: 28
+  stay_max: 32
+  require_single_airline: true
+  include_unknown_airline: false
+
+output:
+  dir: output
+  formats: [html, png]
+
+database:
+  path: data/processed/flights.db
+
+timezone: "America/Los_Angeles"
+
+anomaly:
+  price_drop_threshold_pct: 15.0
+
+ranking:
+  duration_penalty_per_hour_usd: 5.0

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Generated data (keep templates, ignore accumulated data and outputs)
+data/processed/
+data/raw/mock_*.json
+output/*.html
+output/*.png
+output/*.csv
+output/*.md
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

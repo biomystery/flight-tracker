@@ -1,0 +1,61 @@
+{
+  "_instructions": [
+    "Fill in this template after searching on a flight website.",
+    "Delete or ignore any field you cannot find — it will be left empty.",
+    "Delete _instructions before committing.",
+    "Save as data/raw/<source>_YYYY-MM-DD.json, then run:",
+    "  python -m src.main ingest --source trip_manual --input data/raw/<source>_YYYY-MM-DD.json"
+  ],
+  "source": "trip_manual",
+  "captured_at": "2026-05-21T10:30:00-07:00",
+  "search_params": {
+    "origin": "LAX",
+    "destination": "NKG",
+    "departure_date": "2026-06-24",
+    "return_date": "2026-07-24"
+  },
+  "results": [
+    {
+      "_comment": "Result #1 — copy this block for each additional itinerary",
+      "price_total_usd": 880.00,
+      "currency_original": "USD",
+      "price_original": 880.00,
+      "airline_marketing": "Air China",
+      "airline_operating": "Air China",
+      "stops_outbound": 1,
+      "stops_inbound": 1,
+      "stop_airports_outbound": "PEK",
+      "stop_airports_inbound": "PEK",
+      "duration_outbound_minutes": 840,
+      "duration_inbound_minutes": 780,
+      "single_airline_flag": "yes",
+      "same_ticket_flag": "yes",
+      "cabin": "economy",
+      "baggage_info": "1 checked bag included",
+      "fare_class": "Y",
+      "booking_url_or_reference": "https://trip.com/flights/...",
+      "notes": ""
+    },
+    {
+      "_comment": "Result #2",
+      "price_total_usd": 850.00,
+      "currency_original": "USD",
+      "price_original": 850.00,
+      "airline_marketing": "China Eastern",
+      "airline_operating": "China Eastern",
+      "stops_outbound": 1,
+      "stops_inbound": 1,
+      "stop_airports_outbound": "PVG",
+      "stop_airports_inbound": "PVG",
+      "duration_outbound_minutes": 870,
+      "duration_inbound_minutes": 810,
+      "single_airline_flag": "yes",
+      "same_ticket_flag": "yes",
+      "cabin": "economy",
+      "baggage_info": "1 checked bag included",
+      "fare_class": "M",
+      "booking_url_or_reference": "https://trip.com/flights/...",
+      "notes": ""
+    }
+  ]
+}
